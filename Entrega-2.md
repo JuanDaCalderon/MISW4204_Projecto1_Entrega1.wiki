@@ -1,5 +1,5 @@
 ## Sustentacion
 https://youtu.be/B_h9ERrrMJY
 
-## Archivo Arquitectura, conclusiones y consideraciones
+## Documento Arquitectura, conclusiones y consideraciones
 [Proyecto entrega 2 - Arquitectura, conclusiones y consideraciones.pdf](https://github.com/JuanDaCalderon/MISW4204_Projecto1_Entrega1/files/13198579/Proyecto.entrega.2.-.Arquitectura.conclusiones.y.consideraciones.pdf)

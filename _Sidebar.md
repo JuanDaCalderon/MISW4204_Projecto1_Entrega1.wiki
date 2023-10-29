@@ -2,4 +2,4 @@
 
 ### [Entrega 2](entrega_2)
 
-### [Entrega 2](Documentación)
+### [Entrega 1](Documentación)
